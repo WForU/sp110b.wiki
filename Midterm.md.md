@@ -16,6 +16,8 @@ The Operating System where Virtual Box is called the "host" OS. The operating sy
 
 Linux is one the virtual machine that Virtual Box support. Basically Linux is an open source OS that connect between all of your software and the physical resources that do the work. In Linux there's a system called command line, the command line is your direct access to a computer. It's where you ask software to perform hardware actions that point-and-click graphical user interfaces (GUIs) simply can't ask. 
 
+```
+
 <h1>Command Line</h1>
 
 ```
