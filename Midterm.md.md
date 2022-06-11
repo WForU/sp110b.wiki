@@ -34,8 +34,6 @@ you can use "whoami" to show your identity
 
 df -h is to show the directory file and showing you the size, the used size, availability, and use %
 
-https://github.com/WForU/sp110b/blob/master/df.png
-```
 
 cat command is used to list the contents of a file on the standart output
 ex : - cat > filename creates a new file
@@ -57,6 +55,10 @@ sudo command is short for SuperUser Do, this command enables you to perform task
 
 tail command will display the last ten lines of a text file
 ex : tail -n filename.ext.
+
+```
+
+![]https://github.com/WForU/sp110b/blob/master/df.png
 
 ```
 
