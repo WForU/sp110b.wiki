@@ -58,7 +58,7 @@ ex : tail -n filename.ext.
 
 ```
 
-![]https://github.com/WForU/sp110b/blob/master/df.png
+https://github.com/WForU/sp110b/blob/master/df.png
 
 
 src : -https://www.hostinger.com/tutorials/linux-commands
