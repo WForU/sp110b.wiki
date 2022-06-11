@@ -30,6 +30,10 @@ To turn off the system you can type :
 
 you can use "whoami" to show your identity
 
+```
+![](https://github.com/WForU/sp110b/blob/master/whoami.png)
+```
+
 -F is use to separate the column
 
 df -h is to show the directory file and showing you the size, the used size, availability, and use %
@@ -48,6 +52,10 @@ ex : cp images.jpg/home/username/pictures would create a copy of images.jpg from
 mkdir command to make a new directory
 ex : if you type mkdir Music it will create a directory called Music
 
+```
+![](https://github.com/WForU/sp110b/blob/master/mkdir.png)
+```
+
 touch command allows you to create a blank new file through the Linux command line
 ex : touch /home/username/documents/web.html to create an HTML file entitled web under the documents direcotry
 
@@ -55,6 +63,10 @@ grep command lets you search through all the text in a given file (this command 
 ex : grep blue notepad.txt will search for the word blue in the notepad file.
 
 sudo command is short for SuperUser Do, this command enables you to perform tasks that require administrative or root permissions
+
+```
+![](https://github.com/WForU/sp110b/blob/master/sudo.png)
+```
 
 tail command will display the last ten lines of a text file
 ex : tail -n filename.ext.
