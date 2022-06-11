@@ -54,3 +54,9 @@ sudo command is short for SuperUser Do, this command enables you to perform task
 
 tail command will display the last ten lines of a text file
 ex : tail -n filename.ext.
+
+```
+
+src : https://www.hostinger.com/tutorials/linux-commands
+      https://www.computerhope.com/jargon/v/virtualbox.htm
+      
