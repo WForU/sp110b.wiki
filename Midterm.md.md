@@ -1,6 +1,7 @@
 <h1>Virtual Box</h1>
 
 ```
+
 Virtual Box is open-source software for virtualizing the x86 computing architecture. It acts as a hypervisor, creating a VM (Virtual Machine) where the user can run another OS (Operating System).
 
 ```
