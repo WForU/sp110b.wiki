@@ -58,5 +58,6 @@ ex : tail -n filename.ext.
 ```
 
 src : https://www.hostinger.com/tutorials/linux-commands
-      https://www.computerhope.com/jargon/v/virtualbox.htm
+https://www.computerhope.com/jargon/v/virtualbox.htm
+few of the command line is from my notes from taking Linux class
       
