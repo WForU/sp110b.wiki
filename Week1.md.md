@@ -24,5 +24,6 @@ Compiles myprogram.c with the debugging option (-g). You still get an a.out, but
 Opens GDB with file a.out, but does not run the program. You’ll see a prompt (gdb)
 
 <h1>Source :</h1>
+
 - https://code.visualstudio.com/docs/cpp/config-mingw
 - https://betterexplained.com/articles/debugging-with-gdb/
