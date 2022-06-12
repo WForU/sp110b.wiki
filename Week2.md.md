@@ -11,6 +11,7 @@ For Example:
     Since the size of int is 4 bytes, this statement will allocate 400 bytes of memory. And, the pointer ptr holds the address of the first byte in the allocated memory.
 
 ![](https://github.com/WForU/sp110b/blob/master/Malloc-function-in-c.png)
+
 If space is insufficient, allocation fails and returns a NULL pointer.
 
 Example: 
