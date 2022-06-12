@@ -22,3 +22,7 @@ Gdb is a debugger for C (and C++). It allows you to do things like run the progr
 Compiles myprogram.c with the debugging option (-g). You still get an a.out, but it contains debugging information that lets you use variables and function names inside GDB, rather than raw memory locations
 * gdb a.out
 Opens GDB with file a.out, but does not run the program. You’ll see a prompt (gdb)
+
+<h1>Source :</h1>
+* https://code.visualstudio.com/docs/cpp/config-mingw
+* https://betterexplained.com/articles/debugging-with-gdb/
