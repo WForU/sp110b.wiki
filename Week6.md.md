@@ -50,3 +50,4 @@ message:  db        "Hello, World", 10      ; note the newline at the end
 
 * https://www.cs.virginia.edu/~evans/cs216/guides/x86.html
 * https://en.wikipedia.org/wiki/X86
+* https://cs.lmu.edu/~ray/notes/x86assembly/
