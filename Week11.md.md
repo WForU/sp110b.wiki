@@ -14,6 +14,22 @@ A zombie process is a process whose execution is completed but it still has an e
 
 ![](https://github.com/WForU/sp110b/blob/master/Zombie%20Process%20in%20LInux.png)
 
+<h1>Race Condition</h1>
+
+A race condition is a condition where in program a thread was run or finished at an unexpected time, so it may cause unpredictable behavior, such as incorrect output or a deadlock. For example if the correct process should be
+
+    Load variable X
+    Load variable Y
+    Check result of X + Y
+
+but in race condition the program may run in incorrect sequence instead:
+
+    Load variable X
+    Check result of X + Y
+    Load variable Y
+
+The result from the incorrect sequence of function may result an inconsistence output because the variable Y has not been loaded yet when the function start to do the operation X + Y. 
+
 <h1>Source : </h1>
 
 * https://stackoverflow.com/questions/1780599/what-is-the-meaning-of-posix
