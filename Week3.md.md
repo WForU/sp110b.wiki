@@ -1,3 +1,14 @@
+<h1>BNF</h1>
+
+When describing languages, Backus-Naur form (BNF) is a formal notation for encoding grammars intended for human consumption. When describing languages, Backus-Naur form (BNF) is a formal notation for encoding grammars intended for human consumption. 
+
+Every rule in Backus-Naur form has the following structure: 
+-The symbol ::= means "may expand into" and "may be replaced with." 
+-Every name in Backus-Naur form is surrounded by angle brackets, < >, whether it appears on the left- or right-hand side of the rule. 
+-An expansion is an expression containing terminal symbols and non-terminal symbols, joined together by sequencing and choice
+-A terminal symbol is a literal like ("+" or "function") or a class of literals (like integer). 
+
+
 <h1>EBNF</h1>
 
 Extended Backus-Naur form (EBNF) is a collection of extensions to Backus-Naur form. Not all of these are strictly a superset, as some change the rule-definition relation ::= to =, while others remove the angled brackets from non-terminals. 
