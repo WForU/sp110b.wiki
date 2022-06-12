@@ -10,8 +10,6 @@ For Example:
     ptr = (int*) malloc(100 * sizeof(int));
     Since the size of int is 4 bytes, this statement will allocate 400 bytes of memory. And, the pointer ptr holds the address of the first byte in the allocated memory.
 
-![](https://github.com/WForU/sp110b/blob/master/Malloc-function-in-c.png)
-
 If space is insufficient, allocation fails and returns a NULL pointer.
 
 Example: 
@@ -62,3 +60,26 @@ Enter number of elements: 5
 Memory successfully allocated using malloc.
 The elements of the array are: 1, 2, 3, 4, 5,
 ```
+
+<h1>CPU0</h1>
+
+Cpu0 is a 32-bit architecture. It has 16 general purpose registers (R0, …, R15), co-processor registers (like Mips), and other special registers. Its structure is illustrated in [Fig. 3](https://jonathan2251.github.io/lbd/llvmstructure.html#llvmstructure-f1) below.
+
+![](https://github.com/WForU/sp110b/blob/master/cpu0.png)
+
+<h1>CPU0 Instruction</h1>
+
+The Cpu0 instruction set can be divided into three types: L-type instructions, which are generally associated with memory operations, A-type instructions for arithmetic operations, and J-type instructions that are typically used when altering control flow (i.e. jumps). [Fig. 4](https://jonathan2251.github.io/lbd/llvmstructure.html#llvmstructure-f2) illustrates how the bitfields are broken down for each type of instruction.
+
+![](https://github.com/WForU/sp110b/blob/master/cpu0%20inst.png)
+
+<h1>CPU0 3-Phase Design</h1>
+
+The most popular design for a traditional static compiler (like most C compilers) is the three phase design whose major components are the front end, the optimizer and the back end, as seen in. The front end parses source code, checking it for errors, and builds a language-specific Abstract Syntax Tree (AST) to represent the input code. The AST is optionally converted to a new representation for optimization, and the optimizer and back end are run on the code.
+
+![](https://github.com/WForU/sp110b/blob/master/cpu0%203%20phase.png)
+
+<h1>Source :</h1>
+
+* https://www.geeksforgeeks.org/dynamic-memory-allocation-in-c-using-malloc-calloc-free-and-realloc/
+* https://jonathan2251.github.io/lbd/llvmstructure.html
