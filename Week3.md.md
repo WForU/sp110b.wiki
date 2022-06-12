@@ -11,12 +11,14 @@ Ex :
 allows factors to be negated. 
 
 **Repetition**
+
 In EBNF, curly braces indicate that the expression may be repeated zero or more times. 
 Ex :  <args> ::= <arg> { "," <arg> }
 
 defines a conventional comma-separated argument list. 
 
 **Grouping**
+
 To indicate precedence, EBNF grammars may use parentheses, (), to explictly define the order of expansion. 
 Ex :  <expr> ::= <term> ("+" | "-") <expr>
 
