@@ -63,13 +63,13 @@ The elements of the array are: 1, 2, 3, 4, 5,
 
 <h1>CPU0</h1>
 
-Cpu0 is a 32-bit architecture. It has 16 general purpose registers (R0, …, R15), co-processor registers (like Mips), and other special registers. Its structure is illustrated in [Fig. 3](https://jonathan2251.github.io/lbd/llvmstructure.html#llvmstructure-f1) below.
+Cpu0 is a 32-bit architecture. It has 16 general purpose registers (R0, …, R15), co-processor registers (like Mips), and other special registers. Its structure is illustrated below.
 
 ![](https://github.com/WForU/sp110b/blob/master/cpu0.png)
 
 <h1>CPU0 Instruction</h1>
 
-The Cpu0 instruction set can be divided into three types: L-type instructions, which are generally associated with memory operations, A-type instructions for arithmetic operations, and J-type instructions that are typically used when altering control flow (i.e. jumps). [Fig. 4](https://jonathan2251.github.io/lbd/llvmstructure.html#llvmstructure-f2) illustrates how the bitfields are broken down for each type of instruction.
+The Cpu0 instruction set can be divided into three types: L-type instructions, which are generally associated with memory operations, A-type instructions for arithmetic operations, and J-type instructions that are typically used when altering control flow (i.e. jumps). illustrates how the bitfields are broken down for each type of instruction.
 
 ![](https://github.com/WForU/sp110b/blob/master/cpu0%20inst.png)
 
