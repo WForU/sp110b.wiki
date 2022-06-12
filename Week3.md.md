@@ -4,6 +4,7 @@ Extended Backus-Naur form (EBNF) is a collection of extensions to Backus-Naur fo
 
 **Option**
 In EBNF, square brackets around an expansion, [ expansion ], indicates that this expansion is optional. 
+
 Ex :
 <term> ::= [ "-" ] <factor>
 
