@@ -27,8 +27,7 @@ To turn off the system you can type :
 - poweroff shutdown -h now
 - halt -p
 - reboot shutdown -r now
-
-you can use "whoami" to show your identity
+- ``` whoami ``` to show your identity
 
 ```
 ![](https://github.com/WForU/sp110b/blob/master/whoami.png)
