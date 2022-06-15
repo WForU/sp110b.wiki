@@ -10,13 +10,13 @@ The Operating System where Virtual Box is called the "host" OS. The operating sy
 
 
 
-<h1>Linux</h1>
+## Linux
 
 
 Linux is one the virtual machine that Virtual Box support. Basically Linux is an open source OS that connect between all of your software and the physical resources that do the work. In Linux there's a system called command line, the command line is your direct access to a computer. It's where you ask software to perform hardware actions that point-and-click graphical user interfaces (GUIs) simply can't ask. 
 
 
-<h1>Command Line</h1>
+### Command Line
 
 ```
 
@@ -70,8 +70,11 @@ ex : tail -n filename.ext.
 
 ```
 
+## MacOS
 
-<h1>Source :</h1>
+VirtualBox, like Parallels Desktop and VMware Fusion, lets you run Windows either in a window on your Mac desktop or in full-screen mode. It also offers a third mode called Seamless that lets you run a single Windows app in a window on your Mac desktop, or full-screen, hiding the Windows taskbar and desktop
+
+## Source : 
 
 -https://www.hostinger.com/tutorials/linux-commands
 
