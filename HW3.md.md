@@ -36,6 +36,7 @@ int main() {
 [root@localhost jit]# gcc jitPlus3.c -o jitPlus3
 [root@localhost jit]# ./jitPlus3
 plus3(5) = 8
+```
 
 ## Source :
 
